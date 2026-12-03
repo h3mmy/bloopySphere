@@ -82,3 +82,20 @@ loris:
   preset: "yt_music_channel"
   download:
     url: "https://music.youtube.com/channel/UCDAx8k9F4lg4RmizDADkWfg"
+earth_to_eve:
+  preset: "yt_music_channel"
+  download:
+    url: "https://music.youtube.com/channel/UCwit9qg5C7Ewgs1rth-GD7w"
+fox_gunn:
+  preset: "yt_music_channel"
+  download:
+    url: "https://music.youtube.com/channel/UCTCPcIvs2mlfS1M2_gHFb5A"
+helluva_boss:
+  preset: "yt_music_channel"
+  download:
+    url: "https://music.youtube.com/channel/UCDl4z9JAB6B8zf84A27mv_Q"
+#saint_levant:
+#  preset: "yt_music_channel"
+#  download:
+#    url: "https://music.youtube.com/channel/UCCzciZk37I_YOOb94rpO62g"
+
