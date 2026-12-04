@@ -95,7 +95,7 @@ spec:
           - --ref=master
           - --period=24h
           - --root=/add-ons
-          - --git-config-add=safe.directory:'/add-ons'
+          - --git-config-add=safe.directory:'*'
         volumeMounts:
           - { name: add-ons, mountPath: /add-ons }
     resources:
