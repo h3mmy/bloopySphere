@@ -30,7 +30,7 @@ spec:
           app:
             image:
               repository: ghcr.io/jlesage/musicbrainz-picard
-              tag: v26.12.1@sha256:f50d5539d5da6a03a0b4a1bacdffa415b2c3ee33ad7af099d0580bbea9c62929
+              tag: v26.12.2@sha256:8157a5489148609f9beb0870e82d5f02d2f43e46c3ff5744c7d38776106dc2b9
             env:
               TZ: "${TZ}"
               USER_ID: "568"
