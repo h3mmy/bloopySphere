@@ -100,6 +100,11 @@ spec:
         type: emptyDir
         globalMounts:
           - path: /.npm
+      temp:
+        type: emptyDir
+        globalMounts:
+          - path: /tmp
+            readOnly: false
       metadata:
         existingClaim: audiobookshelf-metadata
         globalMounts:
