@@ -27,7 +27,7 @@ spec:
   values:
     image:
       repository: ghcr.io/home-operations/tautulli
-      tag: 2.16.1@sha256:492b201778383bc58ef061dbd2584d9c0e5cfbd5090a1d48340b65589e26b144
+      tag: 2.19.2@sha256:6056e5719cf8b1d07b85cacecbe4334c7849b79636721e35b2e42745672886e2
     env:
       TZ: "${TZ}"
       TAUTULLI__BASE_URL: "https://tautulli.${XYZ_DOMAIN}/"
