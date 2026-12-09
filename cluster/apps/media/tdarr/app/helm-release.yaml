@@ -46,7 +46,7 @@ spec:
           main:
             image:
               repository: ghcr.io/haveagitgat/tdarr_acc
-              tag: 3.10.00
+              tag: 3.12.00
               pullPolicy: IfNotPresent
             env:
               webUIPort: &web-port 8265
