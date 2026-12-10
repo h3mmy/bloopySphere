@@ -42,6 +42,10 @@ punkish:
   preset: "yt_music_playlist"
   download:
     url: "https://music.youtube.com/playlist?list=PLEWd9S4sEt1A4yYJalehcXgRWu2T9IEoI"
+brain_itchy:
+  preset: "yt_music_playlist"
+  download:
+    url: "https://music.youtube.com/playlist?list=PLEWd9S4sEt1B4kSHNINLQQM5ufzdhwh9w"
 dounia:
   preset: "yt_music_channel"
   download:
