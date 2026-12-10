@@ -46,6 +46,15 @@ brain_itchy:
   preset: "yt_music_playlist"
   download:
     url: "https://music.youtube.com/playlist?list=PLEWd9S4sEt1B4kSHNINLQQM5ufzdhwh9w"
+working_to_a_beat:
+  preset: "yt_music_playlist"
+  download:
+    url: "https://music.youtube.com/playlist?list=PLEWd9S4sEt1BCw4SRqd28XUWzDbpgcqYz"
+embodying_a_mood:
+  preset: "yt_music_playlist"
+  download:
+    url: "https://music.youtube.com/playlist?list=PLEWd9S4sEt1ClUCj5p3LoXHwLtS2pPL7h"
+
 dounia:
   preset: "yt_music_channel"
   download:
