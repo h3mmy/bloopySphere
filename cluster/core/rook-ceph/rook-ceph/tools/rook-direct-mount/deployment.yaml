@@ -19,7 +19,7 @@ spec:
       dnsPolicy: ClusterFirstWithHostNet
       containers:
         - name: rook-direct-mount
-          image: rook/ceph:v1.19.12@sha256:002e39107860c3c5f7b6d8249584f29b830eab0aa4aa5dce34c297d8e06804a0
+          image: rook/ceph:v1.21.4@sha256:d31dd93b3a2d5c8132398b7f946fb9e9b5683d7e5bd72335ee6eb28dd9e6e3a4
           command: ["/bin/bash"]
           args: ["-m", "-c", "/usr/local/bin/toolbox.sh"]
           imagePullPolicy: IfNotPresent
