@@ -23,7 +23,7 @@ spec:
   values:
     image:
       repository: ghcr.io/home-operations/jackett
-      tag: 0.25.126
+      tag: 0.25.143
     env:
       TZ: ${TZ}
     service:
