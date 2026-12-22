@@ -2,7 +2,7 @@ terraform {
   required_providers {
     cloudflare = {
       source  = "cloudflare/cloudflare"
-      version = "4.52.11"
+      version = "4.52.12"
     }
     sops = {
       source  = "carlpett/sops"
